@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <script src="https://www.paypal.com/sdk/js?client-id=BAABAYqlYPuuacWYisonW5_My09JdLWK4gAQ3ZknqkOTVx2fdg4mRG1jhpUDqlk4yVF_0uvrOl_r3L9d74&components=hosted-buttons&disable-funding=venmo&currency=USD">
+    </script>
+    </head>
+
+  <body>
+    <h1>Bienvenido a mi Tienda online</h1>
+    <div id="paypal-container-KPPHEJCZSYUQU"></div>
+    <script>
+        paypal.HostedButtons({
+            hostedButtonId: "KPPHEJCZSYUQU",
+        }).render("#paypal-container-KPPHEJCZSYUQU")
+    </script>
+  </body>
+
+</html>
